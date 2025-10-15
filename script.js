@@ -82,7 +82,7 @@ const participants = [
     { name: "Gariga Aadesh", roll: "24R21A05BG", year: "Second", branch: "CSE", github: "", linkedin: "" },
     { name: "MANGAJI DURGA PRASAD", roll: "23R21A12F9", year: "Third", branch: "IT", github: "", linkedin: "" },
     { name: "Sahithi Gaddoju", roll: "23R21A6716", year: "Third", branch: "CSD-A", github: "", linkedin: "" },
-    { name: "CH Nidhi Reddy", roll: "24R21A6613", year: "Second", branch: "CSM", github: "", linkedin: "" },
+    { name: "CH Nidhi Reddy", roll: "24R21A6613", year: "Second", branch: "CSM", github: "https://github.com/nidhi900", linkedin: "https://www.linkedin.com/in/chowdary-nidhi-reddy-b36b5a378?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" },
     { name: "Rathnam Sai Nethra", roll: "23R21A66B7", year: "Third", branch: "CSM-B", github: "", linkedin: "" },
     { name: "Vidhyullatha vadla", roll: "23R21A05C6", year: "Third", branch: "Computer science and engineering", github: "", linkedin: "" },
     { name: "TIPIREDDY MANOGNYA", roll: "24R21A05JD", year: "Second", branch: "CSE", github: "", linkedin: "" },
